@@ -1,43 +1,43 @@
 import React from 'react';
 import { 
   FaBriefcase, 
-  FaCogs, 
-  FaPalette, 
-  FaChartLine, 
-  FaHandshake, 
-  FaRocket 
+  FaCode, 
+  FaPaintBrush, 
+  FaChartBar, 
+  FaRobot, 
+  FaChartLine 
 } from 'react-icons/fa';
 import './Services.css';
 
 const Services = () => {
   const services = [
     {
-      icon: <FaBriefcase />,
+      icon: <FaBriefcase className="service-icon-svg" />,
       title: 'Business Strategy',
-      description: 'Strategic planning and analysis to identify growth opportunities and optimize operations'
+      description: 'Strategic planning and in-depth analysis to identify growth opportunities and optimize operations'
     },
     {
-      icon: <FaCogs />,
+      icon: <FaCode className="service-icon-svg" />,
       title: 'Technology Solutions',
       description: 'Custom tech solutions designed to streamline processes and enhance productivity'
     },
     {
-      icon: <FaPalette />,
+      icon: <FaPaintBrush className="service-icon-svg" />,
       title: 'Creative Solutions',
       description: 'Innovative design and creative strategies to elevate your brand and customer experience'
     },
     {
-      icon: <FaChartLine />,
+      icon: <FaChartBar className="service-icon-svg" />,
       title: 'Process Optimization',
       description: 'Analyze and improve workflows to eliminate inefficiencies and reduce costs'
     },
     {
-      icon: <FaHandshake />,
-      title: 'Change Management',
-      description: 'Guide organizations through transformation with proven methodologies'
+      icon: <FaRobot className="service-icon-svg" />,
+      title: 'Ai Integration',
+      description: 'Facilitate Artificial intelligence(Ai) adaptation and Ai resource implementation'
     },
     {
-      icon: <FaRocket />,
+      icon: <FaChartLine className="service-icon-svg" />,
       title: 'Growth Consulting',
       description: 'Data-driven insights to accelerate growth and maximize market potential'
     }
@@ -48,7 +48,6 @@ const Services = () => {
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">Our Services</h2>
-          <p className="section-subtitle">Comprehensive consulting expertise across multiple domains</p>
         </div>
         <div className="services-grid">
           {services.map((service, index) => (

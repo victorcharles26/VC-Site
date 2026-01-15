@@ -3,3 +3,48 @@
     overflow-x: hidden;
 }
 
+/* Site Logo - Fixed Position */
+.site-logo {
+    position: fixed;
+    top: 1.5rem;
+    right: 2rem;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: var(--transition);
+    cursor: pointer;
+    z-index: 1001;
+    padding: 0.5rem;
+}
+
+.site-logo:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.site-logo-icon {
+    height: 42px;
+    width: auto;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+}
+
+.site-logo-text {
+    font-style: italic;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+@media (max-width: 768px) {
+    .site-logo {
+        top: 1rem;
+        right: 4.5rem;
+        padding: 0.4rem;
+    }
+
+    .site-logo-icon {
+        height: 32px;
+    }
+}

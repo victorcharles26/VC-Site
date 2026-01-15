@@ -1,18 +1,42 @@
 /* Solutions Section */
 .solutions {
-    background: var(--white);
+    background: var(--background);
+    position: relative;
+    overflow: hidden;
+}
+
+.solutions::before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    right: -10%;
+    width: 40%;
+    height: 60%;
+    background: radial-gradient(ellipse at center, rgba(18, 53, 36, 0.03) 0%, transparent 70%);
+    pointer-events: none;
 }
 
 .solutions-content {
-    max-width: 900px;
+    max-width: 800px;
     margin: 0 auto;
 }
 
 .solution-item {
     display: flex;
-    gap: 2rem;
+    gap: 2.5rem;
     margin-bottom: 3rem;
     align-items: flex-start;
+    padding: 2rem;
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.solution-item:hover {
+    transform: translateX(8px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(18, 53, 36, 0.15);
 }
 
 .solution-item:last-child {
@@ -20,38 +44,45 @@
 }
 
 .solution-number {
-    font-family: 'Playfair Display', serif;
-    font-size: 4rem;
-    font-weight: 700;
-    color: var(--primary-green);
-    opacity: 0.2;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 3.5rem;
+    font-weight: 400;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     line-height: 1;
-    min-width: 100px;
+    min-width: 80px;
+    opacity: 0.9;
 }
 
 .solution-text h3 {
-    font-size: 1.75rem;
-    font-weight: 600;
-    color: var(--primary-green);
-    margin-bottom: 1rem;
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
 }
 
 .solution-text p {
-    color: var(--text-gray);
+    color: var(--text-muted);
     line-height: 1.8;
-    font-size: 1.05rem;
+    font-size: 1rem;
 }
 
 @media (max-width: 768px) {
     .solution-item {
         flex-direction: column;
         gap: 1rem;
+        padding: 1.5rem;
     }
 
     .solution-number {
         min-width: auto;
-        font-size: 3rem;
+        font-size: 2.5rem;
+    }
+
+    .solution-text h3 {
+        font-size: 1.35rem;
     }
 }
-

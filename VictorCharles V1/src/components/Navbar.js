@@ -24,23 +24,9 @@ const Navbar = () => {
   };
 
   return (
-    <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
-      <div className="container">
-        <div className="nav-content">
-          <Link to="home" smooth={true} duration={500} className="logo">
-            <img src="/Images/icon.jpg" alt="Victor Charles Logo" className="logo-icon" />
-            <span className="logo-text">Victor Charles</span>
-          </Link>
-          <button 
-            className={`mobile-menu-toggle ${isMobileMenuOpen ? 'active' : ''}`}
-            onClick={toggleMobileMenu}
-            aria-label="Toggle menu"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-          <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
+    <nav className={`navbar ${isScrolled ? 'scrolled' : ''} ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
+      <div className="nav-content">
+        <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
             <li>
               <Link to="home" smooth={true} duration={500} className="nav-link" onClick={closeMobileMenu}>
                 Home
@@ -67,7 +53,15 @@ const Navbar = () => {
               </Link>
             </li>
           </ul>
-        </div>
+        <button 
+          className={`mobile-menu-toggle ${isMobileMenuOpen ? 'active' : ''}`}
+          onClick={toggleMobileMenu}
+          aria-label="Toggle menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </nav>
   );

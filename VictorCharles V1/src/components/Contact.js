@@ -57,8 +57,8 @@ const Contact = () => {
     <section id="contact" className="contact">
       <div className="container">
         <div className="section-header">
-          <h2 className="section-title">Let's Solve Your Challenges</h2>
-          <p className="section-subtitle">Ready to transform your business? Get in touch today</p>
+          <h2 className="section-title">Let's Better Your Business</h2>
+          <p className="section-subtitle">Ready to improve your business? Get in touch today</p>
         </div>
         <div className="contact-content">
           <div className="contact-info">

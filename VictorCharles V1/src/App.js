@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-scroll';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -12,6 +13,9 @@ function App() {
   return (
     <div className="App">
       <Navbar />
+      <Link to="home" smooth={true} duration={500} className="site-logo">
+        <img src="/Images/victorcharles icon logo.png" alt="Victor Charles Logo" className="site-logo-icon" />
+      </Link>
       <Hero />
       <Services />
       <Solutions />

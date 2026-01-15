@@ -1,67 +1,113 @@
 /* Services Section */
 .services {
-    background: var(--bg-light);
+    background: var(--surface);
+    position: relative;
+}
+
+.services::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
 }
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
 }
 
 .service-card {
-    background: var(--white);
-    padding: 2.5rem;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px var(--shadow);
-    transition: all 0.3s ease;
-    text-align: center;
+    background: var(--background);
+    padding: 2.5rem 2rem;
+    border-radius: var(--radius-lg);
+    transition: var(--transition);
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid transparent;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 40px var(--shadow-dark);
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--border);
+    background: var(--surface);
+}
+
+.service-card:hover::before {
+    transform: scaleX(1);
 }
 
 .service-icon {
-    font-size: 3rem;
+    width: 56px;
+    height: 56px;
     margin-bottom: 1.5rem;
-    color: var(--primary-green);
+    color: var(--primary);
     display: flex;
     justify-content: center;
     align-items: center;
+    background: linear-gradient(135deg, rgba(18, 53, 36, 0.08) 0%, rgba(18, 53, 36, 0.04) 100%);
+    border-radius: var(--radius-md);
+    font-size: 1.5rem;
+    transition: var(--transition);
 }
 
-.service-icon svg {
-    transition: transform 0.3s ease;
+.service-card:hover .service-icon {
+    background: var(--primary);
+    color: var(--surface);
+    transform: scale(1.05);
 }
 
-.service-card:hover .service-icon svg {
-    transform: scale(1.1) rotate(5deg);
+.service-icon svg,
+.service-icon-svg {
+    transition: var(--transition);
+    width: 24px;
+    height: 24px;
 }
 
 .service-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--primary-green);
-    margin-bottom: 1rem;
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
 }
 
 .service-description {
-    color: var(--text-gray);
+    color: var(--text-muted);
     line-height: 1.7;
+    font-size: 0.95rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
     .services-grid {
         grid-template-columns: 1fr;
     }
-}
 
-@media (max-width: 480px) {
     .service-card {
-        padding: 1.5rem;
+        padding: 2rem 1.5rem;
     }
 }
-

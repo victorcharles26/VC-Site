@@ -24,8 +24,7 @@ const Solutions = () => {
     <section id="solutions" className="solutions">
       <div className="container">
         <div className="section-header">
-          <h2 className="section-title">How We Solve Pain Points</h2>
-          <p className="section-subtitle">Our approach combines expertise, innovation, and practical solutions</p>
+          <h2 className="section-title">How We Better Your Business</h2>
         </div>
         <div className="solutions-content">
           {solutions.map((solution, index) => (
