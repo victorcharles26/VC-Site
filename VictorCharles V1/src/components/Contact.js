@@ -39,12 +39,12 @@ const Contact = () => {
     {
       icon: <FaEnvelope />,
       title: 'Email',
-      info: 'info@victorcharles.com'
+      info: 'info@victorcharles.co.za'
     },
     {
       icon: <FaPhone />,
       title: 'Phone',
-      info: '+1 (555) 123-4567'
+      info: '+27 84 011 5505'
     },
     {
       icon: <FaMapMarkerAlt />,

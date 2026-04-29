@@ -1,4 +1,5 @@
 import React from 'react';
+import { ReactComponent as Image2Vector } from '../Images/image2vector.svg';
 import './Hero.css';
 
 const Hero = () => {
@@ -9,13 +10,8 @@ const Hero = () => {
       <div className="container">
         <div className="hero-content">
           <div className="hero-logo">
-            <img
-              src="/Images/Victor charles image.jpeg"
-              alt="Victor Charles"
-              className="main-logo"
-            />
+            <Image2Vector className="main-logo" role="img" aria-label="Victor Charles logo" />
           </div>
-          <span className="hero-badge">✦ Expert Consulting</span>
           <h1 className="hero-title">
             Developing <span>Better Businesses</span>
           </h1>
